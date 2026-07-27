@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Next-generation AI core and flagship assistant by AsiCloud Corp, featuring futuristic cyan-to-violet glassmorphism UI and real-time conversation memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
